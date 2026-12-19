@@ -54,4 +54,4 @@
 
 - 페이지의 「상담 신청하기」 → Google Form `formResponse` 로 POST (no-cors) → 응답은 Google Form에 저장됩니다.
 - Google Sheet 「DB손해보험_보험가이드_상담신청」 은 헤더(신청일시·이름·연락처·실손 가입 여부·실손 가입 의향·관심 보장·희망 보험료대·상태·메모)만 있는 빈 표입니다.
-  응답을 시트로 옮겨 적거나 새 신청 알림을 받으려면 예약 작업(30분 간격)을 따로 붙이면 됩니다.
+  응답을 시트에 옮겨 적고 새 신청을 알리는 예약 작업 `scheduled-actions/📋-보험가이드-신청-알림`(30분 간격)을 준비해 두었습니다. `scheduled-action register scheduled-actions/📋-보험가이드-신청-알림` 으로 등록하면 동작합니다.
